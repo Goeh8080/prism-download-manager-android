@@ -1,0 +1,16 @@
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+# signing - never commit
+keystore.properties
+*.jks
+*.keystore
+# release binaries are attached to GitHub Releases
+*.apk
+*.aab
